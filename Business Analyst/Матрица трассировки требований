@@ -1,0 +1,133 @@
+Матрица трассировки требований: Инструмент обработки текста
+
+
+
+ID требования
+Описание требования
+Функциональное требование
+Статус
+Архитектурный/дизайн-документ
+Техническая спецификация
+Модуль ПО
+Номер теста
+Протестировано в
+
+
+
+REQ-001
+Конвертация шестнадцатеричных чисел
+FR1: Конвертация (hex) в десятичные
+Реализовано
+Документ архитектуры: internal/transform
+numbers.go
+internal/transform/numbers.go
+TestConvertNumbers
+transform_test.go
+
+
+REQ-002
+Конвертация двоичных чисел
+FR2: Конвертация (bin) в десятичные
+Реализовано
+Документ архитектуры: internal/transform
+numbers.go
+internal/transform/numbers.go
+TestConvertNumbers
+transform_test.go
+
+
+REQ-003
+Изменение регистра
+FR3: Применение (up), (low), (cap)
+Реализовано
+Документ архитектуры: internal/transform
+case.go
+internal/transform/case.go
+TestConvertCase
+transform_test.go
+
+
+REQ-004
+Изменение регистра с количеством
+FR4: Применение (up, N) и т.д.
+Реализовано
+Документ архитектуры: internal/transform
+case.go
+internal/transform/case.go
+TestConvertCase
+transform_test.go
+
+
+REQ-005
+Форматирование пунктуации
+FR5: Форматирование пробелов пунктуации
+Реализовано
+Документ архитектуры: internal/transform
+punctuation.go
+internal/transform/punctuation.go
+TestFormatPunctuation
+transform_test.go
+
+
+REQ-006
+Сохранение групп пунктуации
+FR6: Сохранение групп, таких как ...
+Реализовано
+Документ архитектуры: internal/transform
+punctuation.go
+internal/transform/punctuation.go
+TestFormatPunctuation
+transform_test.go
+
+
+REQ-007
+Форматирование кавычек
+FR7: Форматирование одинарных кавычек
+Реализовано
+Документ архитектуры: internal/transform
+quotes.go
+internal/transform/quotes.go
+TestFormatQuotes
+transform_test.go
+
+
+REQ-008
+Коррекция артиклей
+FR8: Замена “a” на “an”
+Реализовано
+Документ архитектуры: internal/transform
+articles.go
+internal/transform/articles.go
+TestCorrectArticles
+transform_test.go
+
+
+REQ-009
+Обработка файлов
+FR9: Чтение/запись .txt файлов
+Реализовано
+Документ архитектуры: internal/pipeline
+pipeline.go
+internal/pipeline/pipeline.go
+TestProcessFile
+integration_test.go
+
+
+REQ-010
+Обработка ошибок
+FR10: Обработка ошибок
+Реализовано
+Документ архитектуры: internal/util
+errors.go
+internal/util/errors.go
+TestProcessFile
+integration_test.go
+
+
+Примечания:
+
+Статус: Реализовано, Протестировано или В ожидании.
+Архитектурный/дизайн-документ: Ссылка на раздел документа архитектуры.
+Протестировано в: Указывает файл теста, содержащий соответствующие тесты.
+
+Предвидение ошибок (мысль как QA-инженер): Неполное покрытие RTM может пропустить требования. Решение: дважды проверить RTM перед аудитом.
