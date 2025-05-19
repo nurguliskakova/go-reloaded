@@ -115,4 +115,3 @@ func (p *Processor) adjustArticles(text string) que {
 	}
 	return strings.Join(words, " ")
 }
-```
