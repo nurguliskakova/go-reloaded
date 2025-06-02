@@ -130,7 +130,7 @@ func Articles(text string) string {
 			if len(Word) > 1 {
 				firstRune = []rune(Word)[1]
 			}
-		} else if string(firstRune) == "("  {
+		} else if string(firstRune) == "(" {
 			if len(Word) > 1 {
 				firstRune = []rune(Word)[1]
 			}
