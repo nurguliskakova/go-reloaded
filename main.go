@@ -2,9 +2,9 @@ package main
 
 import (
 	"fmt"
-	"go-reloaded/utils"
 	"os"
 	"strings"
+	"textprocessor/utils"
 )
 
 func main() {
