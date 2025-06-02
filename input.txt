@@ -9,3 +9,87 @@ There is no greater agony than bearing an untold story inside you.
 
 Punctuation tests are ... kinda boring ,what do you think ?
 Punctuation tests are... kinda boring, what do you think?
+
+1. Hexadecimal to Decimal Conversion (hex)
+Input: 1E (hex) files were added
+Expected Output: 30 files were added
+Input: The memory size is 2A3 (hex) MB
+Expected Output: The memory size is 675 MB
+Input: Update to version 0F (hex) now
+Expected Output: Update to version 15 now
+
+2. Binary to Decimal Conversion (bin)
+Input: It has been 10 (bin) years
+Expected Output: It has been 2 years
+Input: Permission set to 1010 (bin)
+Expected Output: Permission set to 10
+Input: User ID 1111 (bin) is logged in
+Expected Output: User ID 15 is logged in
+
+3. Uppercase Conversion (up)
+Input: Ready, set, go (up) !
+Expected Output: Ready, set, GO!
+Input: This is so exciting (up, 2)
+Expected Output: This is SO EXCITING
+Input: hello world (up)
+Expected Output: hello WORLD
+
+4. Lowercase Conversion (low)
+Input: I should stop SHOUTING (low)
+Expected Output: I should stop shouting
+Input: PLEASE LOWERCASE THESE WORDS (low, 3)
+Expected Output: please lowercase these words
+Input: HELLO WORLD (low)
+Expected Output: hello world
+
+5. Capitalized Conversion (cap)
+Input: welcome to the brooklyn bridge (cap, 3)
+Expected Output: welcome to the Brooklyn Bridge
+Input: a cat and a dog (cap, 4)
+Expected Output: a Cat And A Dog
+Input: hello world (cap)
+Expected Output: Hello World
+
+6. Punctuation Spacing and Grouping
+Input: I was sitting over there ,and then BAMM !!
+Expected Output: I was sitting over there, and then BAMM!!
+Input: Wait !? Are you sure ...
+Expected Output: Wait!? Are you sure...
+Input: Hello , world !
+Expected Output: Hello, world!
+
+7. Ellipsis and Mixed Punctuation
+Input: I was thinking ... You were right
+Expected Output: I was thinking... You were right
+Input: What happened !?
+Expected Output: What happened!?
+Input: So many dots . . .
+Expected Output: So many dots...
+
+8. Quoted Word and Sentence Spacing
+Input: I am exactly how they describe me: ' awesome '
+Expected Output: I am exactly how they describe me: 'awesome'
+Input: As Elton John said: ' I am the most well-known homosexual in the world '
+Expected Output: As Elton John said: 'I am the most well-known homosexual in the world'
+Input: He whispered: ' secret '
+Expected Output: He whispered: 'secret'
+
+9. Indefinite Article Correction
+Input: There it was. A amazing rock!
+Expected Output: There it was. An amazing rock!
+Input: She bought a apple and a house.
+Expected Output: She bought an apple and a house.
+Input: A honest mistake
+Expected Output: An honest mistake
+
+10. Mixed Modifiers Combined
+Input: This is so exciting (up, 2) ... I should stop shouting (low) now.
+Expected Output: This is SO EXCITING... I should stop shouting now.
+Input: a cat (cap) and a elephant (low) were playing ...
+Expected Output: A Cat and an elephant were playing...
+
+11. Complex Cases with Quotes and Punctuation
+Input: She said: ' hello ' , and then left.
+Expected Output: She said: 'hello', and then left.
+Input: Is this ' correct spacing ' ?
+Expected Output: Is this 'correct spacing'?
