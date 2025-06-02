@@ -2,34 +2,45 @@ package main
 
 import (
 	"fmt"
+	"go-reloaded/utils"
 	"os"
-
-	"textprocessor/processor"
+	"strings"
 )
 
 func main() {
 	if len(os.Args) != 3 {
-		fmt.Println("Usage: go run . <input_file> <output_file>")
-		os.Exit(1)
+		fmt.Println("Usage: go run . sample.txt output.txt")
+		return
 	}
 
-	inputFile, outputFile := os.Args[1], os.Args[2]
+	inputFile := os.Args[1]
+	outputFile := os.Args[2]
 
-	input, err := os.ReadFile(inputFile)
-	if err != nil {
-		fmt.Fprintf(os.Stderr, "Error reading input file: %v\n", err)
-		os.Exit(1)
+	if !strings.HasSuffix(inputFile, ".txt") {
+		fmt.Println("input file is not a .txt file")
+		return
 	}
 
-	processed, err := processor.ProcessText(string(input))
-	if err != nil {
-		fmt.Fprintf(os.Stderr, "Error processing text: %v\n", err)
-		os.Exit(1)
+	if !strings.HasSuffix(outputFile, ".txt") {
+		fmt.Println("output file is not a .txt file")
+		return
 	}
 
-	err = os.WriteFile(outputFile, []byte(processed), 0o644)
+	if inputFile == outputFile {
+		fmt.Println("Files cannot be the same")
+		return
+	}
+	content, err := os.ReadFile(inputFile)
 	if err != nil {
-		fmt.Fprintf(os.Stderr, "Error writing output file: %v\n", err)
-		os.Exit(1)
+		fmt.Println("Error reading file:", err)
+		return
+	}
+
+	text := string(content)
+	text = utils.Process(text)
+	err = os.WriteFile(outputFile, []byte(text), 0o666)
+	if err != nil {
+		fmt.Println("Error writing file:", err)
+		return
 	}
 }
