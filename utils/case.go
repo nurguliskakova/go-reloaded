@@ -66,11 +66,12 @@ func processLine(line string) string {
 }
 
 func applyCase(before, paren string) (string, bool) {
-	// paren: up, low, cap, возможно с числом
-	cmd := ""
-	count := ""
 	paren = strings.TrimSpace(paren)
 	parenLow := strings.ToLower(paren)
+
+	cmd := ""
+	count := ""
+
 	if strings.HasPrefix(parenLow, "up") {
 		cmd = "up"
 		count = strings.TrimSpace(paren[2:])
@@ -83,11 +84,12 @@ func applyCase(before, paren string) (string, bool) {
 	} else {
 		return before, true // не конструкция
 	}
+
 	words := strings.Fields(before)
 	if len(words) == 0 {
 		return before, true
 	}
-	// Определяем сколько слов преобразовать
+
 	n := 1
 	if count != "" {
 		count = strings.Trim(count, ", ")
@@ -100,22 +102,31 @@ func applyCase(before, paren string) (string, bool) {
 			}
 		}
 	}
+
 	if n > len(words) {
 		n = len(words)
 	}
+
 	start := len(words) - n
 	if start < 0 {
 		start = 0
 	}
+
 	for i := start; i < len(words); i++ {
 		switch cmd {
 		case "up":
-			words[i] = strings.ToUpper(words[i])
+			words[i] = toUp(strings.TrimSpace(words[i]))
 		case "low":
-			words[i] = strings.ToLower(words[i])
+			words[i] = toLow(strings.TrimSpace(words[i]))
 		case "cap":
-			words[i] = strings.Title(strings.ToLower(words[i]))
+			words[i] = cap(strings.TrimSpace(words[i]))
 		}
 	}
+
+	// Убираем добавленный пробел из функций toUp, toLow, cap
+	for i := range words {
+		words[i] = strings.TrimSpace(words[i])
+	}
+
 	return strings.Join(words, " "), false
 }
