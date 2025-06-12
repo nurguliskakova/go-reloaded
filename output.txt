@@ -26,28 +26,28 @@ Expected Output: Permission set to 10
 Input: User ID 15 is logged in
 Expected Output: User ID 15 is logged in
 
-3. Uppercase CONVERSION 
+3. Uppercase CONVERSION
 Input: Ready, set, GO!
 Expected Output: Ready, set, GO!
-Input: This is SO EXCITING 
+Input: This is SO EXCITING
 Expected Output: This is SO EXCITING
-Input: hello WORLD 
+Input: hello WORLD
 Expected Output: hello WORLD
 
-4. Lowercase conversion 
-Input: I should stop shouting 
+4. Lowercase conversion
+Input: I should stop shouting
 Expected Output: I should stop shouting
-Input: PLEASE lowercase these words 
+Input: PLEASE lowercase these words
 Expected Output: please lowercase these words
-Input: HELLO world 
+Input: HELLO world
 Expected Output: hello world
 
-5. Capitalized Conversion 
-Input: welcome to The Brooklyn Bridge 
+5. Capitalized Conversion
+Input: welcome to The Brooklyn Bridge
 Expected Output: welcome to the Brooklyn Bridge
-Input: a Cat And A Dog 
+Input: a Cat And A Dog
 Expected Output: a Cat And A Dog
-Input: hello World 
+Input: hello World
 Expected Output: Hello World
 
 6. Punctuation Spacing and Grouping
